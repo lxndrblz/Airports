@@ -1852,7 +1852,7 @@ DJJ,WAJJ,Sentani Airport,-2.5782397,140.5184882521964,269,https://sentani-airpor
 DJM,FCBD,Djambala,-2.515203,14.755771029863677,2493,,Africa/Brazzaville,DJM,CG,,,,AP
 DJN,D66,Delta Junction,64.0488787,-145.7171901,1122,,America/Anchorage,DJN,US,,,,AP
 DJO,DIDL,Daloa,6.866944,-6.466667,790,,Africa/Abidjan,DJO,CI,Daloa,Haut-Sassandra,,AP
-DJT,KDJT,President Donald J. Trump International Airport,26.6859478,-80.09248650717163,32,https://flydjt.org,America/New_York,PBI,US,Haverhill,Florida,Palm Beach County,AP
+DJT,KDJT,President Donald J. Trump International Airport,26.6859478,-80.09248650717163,32,http://flydjt.org,America/New_York,PBI,US,Haverhill,Florida,Palm Beach County,AP
 DJU,BIDV,Djupivogur,64.6430303,-14.2775558,16,,Atlantic/Reykjavik,DJU,IS,Reydarfjoerdur,East,,AP
 DKA,,Katsina,13.0057213,7.659455216289262,1617,http://www.faannigeria.org/nigeria-airport.php?airport=18,Africa/Lagos,DKA,NG,Katsina,Katsina,,AP
 DKI,YDKI,Dunk Island,-17.9371869,146.140759,49,,Australia/Brisbane,DKI,AU,,,,AP
@@ -8071,7 +8071,7 @@ UNK,PAUN,Unalakleet Airport,63.890888849999996,-160.8010690245273,27,,America/An
 UNN,VTSR,Ranong Airport,9.852778,98.629166,57,,Asia/Bangkok,UNN,TH,Ranong,Ranong,,AP
 UNR,ZMUH,Underkhaan,47.316666,110.666664,3410,,Asia/Ulaanbaatar,UNR,MN,Undurkhaan,Hentiy,,AP
 UNT,EGPW,Baltasound,60.7475983,-0.8532495,0,,Europe/London,UNT,GB,,,,AP
-UNU,KUNU,Dodge County,43.4264853,-88.7038347,916,https://co.dodge.wi.gov/community/business/airport,America/Chicago,UNU,US,Juneau,Wisconsin,Dodge County,AP
+UNU,KUNU,Dodge County,58.3,-134.41667,934,http://www.co.dodge.wi.us/index.aspx?page=44,America/Chicago,UNU,US,Juneau,Alaska,Juneau City and Borough,AP
 UOA,NTTX,Mururoa Airstrip,-21.809443,-138.813055,7,,Pacific/Tahiti,UOA,PF,,,,AP
 UOL,WAMY,Buol,1.166667,121.433334,27,,Asia/Makassar,UOL,ID,Kali,Central Sulawesi,,AP
 UOS,KUOS,Franklin County,35.2047567,-85.8995529,1953,,America/Chicago,UOS,US,Sewanee,Tennessee,Franklin County,AP
