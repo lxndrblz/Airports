@@ -2,7 +2,7 @@ code,icao,name,latitude,longitude,elevation,url,time_zone,city_code,country,city
 AAA,NTGA,Anaa,-17.3506654,-145.51111994065877,36,,Pacific/Tahiti,AAA,PF,,,,AP
 AAB,YARY,Arrabury Airport,-26.6967835,141.049092,328,,Australia/Brisbane,AAB,AU,Tanbar,Queensland,Barcoo Shire,AP
 AAC,HEAR,El Arish International Airport,31.0742836,33.829171518733695,85,,Africa/Cairo,AAC,EG,Arish,Muhafazat Shamal Sina',,AP
-AAD,HCAD,Adado Airport,6.09628635,46.637708371259194,980,,Africa/Khartoum,AAD,SO,Adado,,,AP
+AAD,HCAD,Adado Airport,6.09628635,46.637708371259194,980,,Africa/Mogadishu,AAD,SO,Adado,,,AP
 AAE,DABB,Les Salines Airport,36.821392,7.811857,36,,Africa/Algiers,AAE,DZ,El Hadjar,Annaba,,AP
 AAF,KAAF,Apalachicola Regional,29.7302356,-85.02964472072705,19,,America/New_York,AAF,US,Apalachicola,Florida,Franklin County,AP
 AAG,SSYA,Arapoti,-24.1037812,-49.78949435424242,2608,,America/Sao_Paulo,AAG,BR,Jaguariaiva,Parana,Jaguariaiva,AP
@@ -14,7 +14,7 @@ AAL,EKYT,Aalborg Airport,57.0864352,9.868075521300991,19,http://www.aal.dk,Europ
 AAM,FAMD,Mala Mala,-24.8,31.533333,1082,,Africa/Johannesburg,AAM,ZA,,,,AP
 AAN,OMAL,Al Ain Airport,24.260231,55.616627,830,,Asia/Dubai,AAN,AE,,,,AP
 AAO,SVAN,Anaco,9.4298739,-64.47086334549915,692,,America/Caracas,AAO,VE,Anaco,Anzoategui,Municipio Anaco,AP
-AAP,WALS,Aji Pangeran Tumenggung Pranoto International Airport,-0.373611,117.255556,154,http://www.proyek.dishubprovkaltim.info/?pro=1,Asia/Jakarta,AAP,ID,,,,AP
+AAP,WALS,Aji Pangeran Tumenggung Pranoto International Airport,-0.373611,117.255556,154,http://www.proyek.dishubprovkaltim.info/?pro=1,Asia/Makassar,AAP,ID,,,,AP
 AAQ,URKA,Anapa Airport,45.00265265,37.34498313723325,137,http://basel.aero/en/anapa/,Europe/Moscow,AAQ,RU,Anapa,Krasnodarskiy,,AP
 AAR,EKAH,Aarhus Airport,56.304542549999994,10.612849817576597,45,http://www.aar.dk/default.asp?id=87,Europe/Copenhagen,AAR,DK,Ebeltoft,Central Jutland,Syddjurs Kommune,AP
 AAS,,Apalapsili,-3.880849,139.3107060627146,3005,,Asia/Jayapura,AAS,ID,,,,AP
@@ -327,7 +327,7 @@ AOU,VLAP,Attopeu,14.8,106.833336,288,,Asia/Vientiane,AOU,LA,Attapu,Attapu,,AP
 APA,KAPA,Centennial Airport,39.733334,-104.98333,5285,,America/Denver,DEN,US,,,,AP
 APB,SLAP,Apolo,-14.716667,-68.51667,5282,,America/La_Paz,APB,BO,Mapiri,La Paz,,AP
 APC,KAPC,Napa County,38.216488,-122.27657132954653,32,http://www.napacountyairport.org/,America/Los_Angeles,APC,US,American Canyon,California,Napa County,AP
-APD,,Arung Palakka Airport,-4.46021,120.30683,79,,Asia/Jakarta,APD,ID,,,,AP
+APD,,Arung Palakka Airport,-4.46021,120.30683,79,,Asia/Makassar,APD,ID,,,,AP
 APF,KAPF,Naples Municipal Airport,26.1523225,-81.773941382464,29,,America/New_York,APF,US,Naples,Florida,Collier County,AP
 APG,KAPG,Phillips AAF,39.5,-76.166664,72,,America/New_York,APG,US,Aberdeen,Maryland,Harford County,AP
 APH,KAPH,Camp A P Hill,38.05,-77.35,173,,America/New_York,APH,US,Bowling Green,Virginia,Caroline County,AP
@@ -373,7 +373,7 @@ ARM,YARM,Armidale Airport,-30.528625599999998,151.6156495208327,3533,,Australia/
 ARN,ESSA,Stockholm Arlanda Airport,59.6467921,17.937044334194475,88,http://www.swedavia.se/arlanda/,Europe/Stockholm,STO,SE,Marsta,Stockholm,Sigtuna Kommun,AP
 ARO,,Arboletas,8.85,-76.433334,29,,America/Bogota,ARO,CO,Arboletes,Antioquia,,AP
 ARP,,Aragip,-9.8,149.5,1489,,Pacific/Port_Moresby,ARP,PG,,,,AP
-ARQ,SKAT,Arauquita,7.033056,-71.43166,508,,America/Caracas,ARQ,CO,Arauquita,Arauca,,AP
+ARQ,SKAT,Arauquita,7.033056,-71.43166,508,,America/Bogota,ARQ,CO,Arauquita,Arauca,,AP
 ARR,SAVR,Alto Rio Senguerr,-45.033333,-70.833336,2299,,America/Argentina/Catamarca,ARR,AR,Alto Rio Senguer,Chubut,,AP
 ARS,SJVO,Aragarcas,-15.8993998,-52.2411003,1033,,America/Sao_Paulo,ARS,BR,Aragarcas,Goias,Aragarcas,AP
 ART,KART,Watertown Airport,43.990833,-76.021385,275,,America/New_York,ART,US,Dexter,New York,Jefferson County,AP
@@ -388,7 +388,7 @@ ASB,UTAA,Ashgabat Airport,37.9837541,58.36266734224667,669,,Asia/Ashgabat,ASB,TM
 ASC,SLAS,Ascension,-15.916667,-63.15,800,,America/La_Paz,ASC,BO,,,,AP
 ASD,MYAF,Andros Town,24.70832875,-77.77238141570106,32,,America/Nassau,ASD,BS,,,,AP
 ASE,KASE,Aspen Airport,39.219685,-106.864685,7762,http://aspenairport.com/,America/Denver,ASE,US,Aspen,Colorado,Pitkin County,AP
-ASF,URWA,Astrakhan Airport,46.28016705,48.018907153379175,-78,http://xn--80aaaa9dcahhdbllc1cxhc.xn--p1ai/,Europe/Volgograd,ASF,RU,Yaksatovo,Astrakhan,,AP
+ASF,URWA,Astrakhan Airport,46.28016705,48.018907153379175,-78,http://xn--80aaaa9dcahhdbllc1cxhc.xn--p1ai/,Europe/Astrakhan,ASF,RU,Yaksatovo,Astrakhan,,AP
 ASG,NZAS,Ashburton,-43.9,171.78334,255,,Pacific/Auckland,ASG,NZ,Ashburton,Canterbury,Ashburton District,AP
 ASH,KASH,Boire Field,42.78259315,-71.51763052967607,160,,America/New_York,ASH,US,Nashua,New Hampshire,Hillsborough County,AP
 ASI,FHAW,Saint Helena Airport,-7.966667,-14.4,259,http://www.raf.mod.uk/organisation/stations.cfm?selectStation=9DEB5257-FDEF-6850-8B1CFF5050616CC1#cgi.script_name#,Atlantic/St_Helena,ASI,SH,,,,AP
@@ -559,10 +559,10 @@ BAS,AGGE,Balalae,-6.9911804,155.8855471,36,,Pacific/Guadalcanal,BAS,SB,,,,AP
 BAT,SNBA,Airport Chafei Amsei,-20.55,-48.55,1732,,America/Sao_Paulo,BAT,BR,Barretos,Sao Paulo,Barretos,AP
 BAV,ZBOW,Baotou Airport,40.56068065,109.99998138888844,3300,,Asia/Chongqing,BAV,CN,Shulinzhao,Inner Mongolia,,AP
 BAW,,Biawonque,-0.666667,146.35,0,,Africa/Libreville,BAW,GA,,,,AP
-BAX,UNBB,Barnaul Gherman Titov International Airport,53.3635611,83.5504536213013,839,http://airaltay.ru/,Asia/Omsk,BAX,RU,Gon'ba,Altai Krai,,AP
+BAX,UNBB,Barnaul Gherman Titov International Airport,53.3635611,83.5504536213013,839,http://airaltay.ru/,Asia/Barnaul,BAX,RU,Gon'ba,Altai Krai,,AP
 BAY,LRBM,Baia Mare,47.65,23.466667,580,https://aimm.eu/,Europe/Bucharest,BAY,RO,Tautii Magherus,Maramures,,AP
 BAZ,SWBC,Barbelos,-0.966944,-62.933613,137,,America/Manaus,BAZ,BR,Barcelos,Amazonas,Barcelos,AP
-BBA,SCBA,Teniente Vidal Airport,-45.916668,-71.695,1696,,America/Santiago,BBA,CL,,,,AP
+BBA,SCBA,Teniente Vidal Airport,-45.916668,-71.695,1696,,America/Coyhaique,BBA,CL,,,,AP
 BBB,KBBB,Benson Municipal Airport,45.331944,-95.650556,1026,,America/Chicago,BBB,US,Benson,Minnesota,Swift County,AP
 BBC,KBYY,Bay City,28.983334,-95.96667,72,http://www.flybaycity.com/,America/Chicago,BBC,US,Bay City,Texas,Matagorda County,AP
 BBD,KBBD,Curtis Field,31.133333,-99.333336,1686,,America/Chicago,BBD,US,Brady,Texas,McCulloch County,AP
@@ -907,7 +907,7 @@ BOM,VABB,Chhatrapati Shivaji International Airport,19.0901312,72.86370318520977,
 BON,TNCB,Flamingo International Airport,12.133403,-68.27687,55,,America/Kralendijk,BON,BQ,Dorp Tera Kora,Bonaire,,AP
 BOO,ENBO,Bodo Airport,67.264386,14.34774894210406,19,http://www.avinor.no/en/airport/bodo/frontpage,Europe/Oslo,BOO,NO,Bodo,Nordland,Bodo,AP
 BOP,FEFO,Bouar,6.0,15.666667,3179,,Africa/Bangui,BOP,CF,Bouar,Nana-Mambere,,AP
-BOQ,,Boku,-6.533333,155.35,259,,Pacific/Port_Moresby,BOQ,PG,,,,AP
+BOQ,,Boku,-6.533333,155.35,259,,Pacific/Bougainville,BOQ,PG,,,,AP
 BOR,VLBK,Bokeo International Airport,20.323889,100.165556,1175,,Asia/Vientiane,BOR,LA,,,,AP
 BOS,KBOS,Logan International Airport,42.3629737,-71.01350667543224,29,http://www.massport.com/logan/,America/New_York,BOS,US,Chelsea,Massachusetts,Suffolk County,AP
 BOT,AYET,Boset,-7.233333,141.08333,68,,Pacific/Port_Moresby,BOT,PG,,,,AP
@@ -1027,7 +1027,7 @@ BTW,WAOC,Batu Licin,-3.0,116.0,16,,Asia/Makassar,BTW,ID,Sungaikupang,South Kalim
 BTX,YBEO,Betoota,-25.6916043,140.7444657,160,,Australia/Brisbane,BTX,AU,,,,AP
 BTY,KBTY,Beatty,36.9,-116.76667,3366,,America/Los_Angeles,BTY,US,,,,AP
 BTZ,VTSY,Yala Betong International Airport,5.785833,101.1475,801,,Asia/Bangkok,BTZ,TH,Betong,,,AP
-BUA,AYBK,Buka,-5.4221082,154.6732872176393,42,,Pacific/Port_Moresby,BUA,PG,,,,AP
+BUA,AYBK,Buka,-5.4221082,154.6732872176393,42,,Pacific/Bougainville,BUA,PG,,,,AP
 BUB,KBUB,Municipal,41.783333,-99.13333,2171,,America/Chicago,BUB,US,Burwell,Nebraska,Garfield County,AP
 BUC,YBKT,Burketown,-17.7455334,139.5387049,32,,Australia/Brisbane,BUC,AU,,,,AP
 BUD,LHBP,Budapest Ferenc Liszt International Airport,47.43527295,19.2535105675693,469,http://www.bud.hu/english,Europe/Budapest,BUD,HU,Vecses,Pest,,AP
@@ -1088,7 +1088,7 @@ BWK,LDSB,Brac,43.283333,16.683332,1732,,Europe/Zagreb,BWK,HR,Bol,Splitsko-Dalmat
 BWL,6OK6,Blackwell,36.7958654,-97.3172658,1053,,America/Chicago,BWL,US,Blackwell,Oklahoma,Kay County,AP
 BWM,KBWW,Bowman,46.183334,-103.4,2969,http://www.bowmannd.com/county/departments/airport-authority/,America/Boise,BWM,US,Bowman,North Dakota,Bowman County,AP
 BWN,WBSB,Brunei International Airport,4.9423855,114.92908228171993,75,,Asia/Brunei,BWN,BN,Bandar Seri Begawan,Brunei and Muara,,AP
-BWO,UWSB,Balakovo,51.8557388,47.74207317528571,95,,Europe/Volgograd,BWO,RU,Balakovo,Saratov,,AP
+BWO,UWSB,Balakovo,51.8557388,47.74207317528571,95,,Europe/Saratov,BWO,RU,Balakovo,Saratov,,AP
 BWP,AYBI,Bewani,-3.016667,141.15,511,,Pacific/Port_Moresby,BWP,PG,,,,AP
 BWQ,YBRW,Brewarrina,-29.95,146.86667,400,,Australia/Sydney,BWQ,AU,Brewarrina,New South Wales,Brewarrina,AP
 BWS,,Blaine,48.966667,-122.833336,0,,America/Los_Angeles,BWS,US,White Rock,British Columbia,Greater Vancouver Regional District,AP
@@ -1222,7 +1222,7 @@ CCC,MUCC,Jardines del Rey Airport,22.5125,-78.50833,29,,America/Havana,CCC,CU,Mo
 CCE,HECP,Capital International Airport,30.075833,31.833333,833,https://www.civilaviation.gov.eg/Airport/getAirport/23,Africa/Cairo,CAI,EG,,,,AP
 CCF,LFMK,Carcassonne Airport,43.216667,2.316667,370,,Europe/Paris,CCF,FR,Pennautier,Languedoc-Roussillon,Departement de l'Aude,AP
 CCG,E13,Crane County Airport,31.41140455,-102.35929573280173,2552,,America/Chicago,CCG,US,Crane,Texas,Crane County,AP
-CCH,SCCC,Chile Chico,-46.5823172,-71.68903562065907,1000,,America/Santiago,CCH,CL,Chile Chico,Aisen,Provincia General Carrera,AP
+CCH,SCCC,Chile Chico,-46.5823172,-71.68903562065907,1000,,America/Coyhaique,CCH,CL,Chile Chico,Aisen,Provincia General Carrera,AP
 CCI,SSCK,Concordia,-27.181389,-52.050556,2398,,America/Sao_Paulo,CCI,BR,Concordia,Santa Catarina,Concordia,AP
 CCJ,VOCL,Calicut International Airport,11.1363042,75.95411010175508,324,,Asia/Kolkata,CCJ,IN,Ferokh,Kerala,Kozhikode,AP
 CCK,YPCC,Cocos Islands Airport,-12.166667,96.916664,0,,Indian/Cocos,CCK,CC,West Island,,,AP
@@ -1326,7 +1326,7 @@ CGQ,ZYCC,Changchun Longjia International Airport,43.902836,125.217545,748,,Asia/
 CGR,SBCG,Campo Grande International Airport,-20.471576849999998,-54.68224625125994,1788,,America/Campo_Grande,CGR,BR,Campo Grande,Mato Grosso do Sul,Campo Grande,AP
 CGS,KCGS,College Park,33.666668,-84.45,1049,http://www.collegeparkairport.aero/,America/New_York,CGS,US,,,,AP
 CGT,,Chinguitti,20.45,-12.366667,1637,,Africa/Nouakchott,CGT,MR,Chinguetti,Adrar,,AP
-CGV,YCAG,Caiguna,-32.2720286,125.4875656,308,,Australia/Eucla,CGV,AU,Esperance,Western Australia,Esperance Shire,AP
+CGV,YCAG,Caiguna,-32.2720286,125.4875656,308,,Australia/Perth,CGV,AU,Esperance,Western Australia,Esperance Shire,AP
 CGX,,Merrill C Meigs,41.85889,-87.60833,567,,America/Chicago,CHI,US,,,,AP
 CGY,RPMY,Laguindingan International Airport,8.407744,124.61157,626,http://laguindinganinternationalairport.com/,Asia/Manila,CGY,PH,Lumbia,Northern Mindanao,Chartered City of Cagayan de Oro,AP
 CGZ,KCGZ,Municipal,32.88333,-111.75,1391,http://www.casagrandeaz.gov/web/guest/airport,America/Phoenix,CGZ,US,Casa Grande,Arizona,Pinal County,AP
@@ -1388,7 +1388,7 @@ CJJ,RKTU,Cheongju Airport,36.7155563,127.49746427479121,180,http://cheongju.airp
 CJL,OPCH,Chitral,35.887766400000004,71.80073744568793,4875,,Asia/Karachi,CJL,PK,Chitral,Khyber Pakhtunkhwa,,AP
 CJM,VTSE,Chumphon Airport,10.7082453,99.3541087886431,29,,Asia/Bangkok,CJM,TH,Pathio,Chumphon,,AP
 CJN,WICN,Gillespie Field,32.8,-116.96667,433,,America/Los_Angeles,CJN,US,El Cajon,California,San Diego County,AP
-CJS,MMCS,Abraham Gonzalez International Airport,31.638493750000002,-106.42801011006628,3910,,America/Ojinaga,CJS,MX,Ciudad Juarez,Chihuahua,,AP
+CJS,MMCS,Abraham Gonzalez International Airport,31.638493750000002,-106.42801011006628,3910,,America/Ciudad_Juarez,CJS,MX,Ciudad Juarez,Chihuahua,,AP
 CJT,MMCO,Copalar,16.1740488,-92.04572634432391,5111,,America/Mexico_City,CJT,MX,La Trinitaria,Chiapas,,AP
 CJU,RKPC,Jeju International Airport,33.50707105,126.4916441196128,62,,Asia/Seoul,CJU,KR,,,,AP
 CJZ,SJZA,Cajazeiras Airport,-6.882778,-38.615833,1099,,America/Fortaleza,CJZ,BR,Cajazeiras,,,AP
@@ -1791,7 +1791,7 @@ DEQ,,Deqing Moganshan Airport,30.504167,120.107222,29,,Asia/Shanghai,DEQ,CN,Leid
 DER,AYDE,Derim,-6.1,147.08333,5269,,Pacific/Port_Moresby,DER,PG,,,,AP
 DES,FSDR,Desroches,-5.696611750000001,53.655951954638475,32,,Indian/Mahe,DES,SC,Port Glaud,Port Glaud,,AP
 DET,KDET,Detroit City,42.4112358,-83.00852132166864,600,,America/Detroit,DTT,US,Hamtramck,Michigan,Wayne County,AP
-DEX,WAVD,Nop Goliat Airport,-4.8560338000000005,139.47972109915636,154,,Asia/Jakarta,DEX,ID,,,,AP
+DEX,WAVD,Nop Goliat Airport,-4.8560338000000005,139.47972109915636,154,,Asia/Jayapura,DEX,ID,,,,AP
 DEZ,OSDZ,Al Jafrah,35.28755,40.186806,682,,Asia/Damascus,DEZ,SY,Deir ez-Zor,Deir ez-Zor,,AP
 DFA,,Danfeng Airport,33.7085,110.2493,1850,,Asia/Shanghai,DFA,CN,Yaoshi,Shaanxi,,AP
 DFI,KDFI,Memorial,41.283333,-84.36667,685,http://www.defiance-county.com/airport/index.html,America/New_York,DFI,US,Defiance,Ohio,Defiance County,AP
@@ -1924,20 +1924,20 @@ DON,MGDL,Dos Lagunas,17.633333,-89.666664,1049,,America/Guatemala,DON,GT,,,,AP
 DOO,AYDR,Dorobisoro,-9.266667,147.55,2247,,Pacific/Port_Moresby,DOO,PG,,,,AP
 DOP,VNDP,Dolpa,28.9853814,82.81900213950593,8182,,Asia/Kathmandu,DOP,NP,,,,AP
 DOR,DFEE,Dori,14.0261569,-0.0650342,918,,Africa/Ouagadougou,DOR,BF,Dori,Sahel,Province du Seno,AP
-DOS,,Dios,-5.533333,154.83333,298,,Pacific/Port_Moresby,DOS,PG,,,,AP
+DOS,,Dios,-5.533333,154.83333,298,,Pacific/Bougainville,DOS,PG,,,,AP
 DOU,SBDO,Dourados Airport,-22.20140635,-54.92640220192091,1423,,America/Campo_Grande,DOU,BR,Dourados,Mato Grosso do Sul,Dourados,AP
 DOV,KDOV,Dover AFB,39.128304799999995,-75.46791931717073,22,http://www.dover.af.mil/,America/New_York,DOV,US,Dover Base Housing,Delaware,Kent County,AP
 DOX,YDRA,Dongara,-29.25,114.933334,13,,Australia/Perth,DOX,AU,,,,AP
 DOY,ZSDY,Dongying Airport,37.5027216,118.78642878231656,29,,Asia/Shanghai,DOY,CN,Shengli,Shandong Sheng,,AP
 DPA,KDPA,DuPage Airport,41.90513465,-88.25218333266092,731,http://www.dupageairport.com/,America/Chicago,CHI,US,Wayne,Illinois,DuPage County,AP
-DPB,SCBI,Pampa Guanaco Airport,-54.05,-68.808333,505,,America/Santiago,DPB,CL,,,,AP
+DPB,SCBI,Pampa Guanaco Airport,-54.05,-68.808333,505,,America/Punta_Arenas,DPB,CL,,,,AP
 DPE,LFAB,Dieppe,49.961388,1.241111,390,,Europe/Paris,DPE,FR,Saint-Martin-en-Campagne,Haute-Normandie,Departement de la Seine-Maritime,AP
 DPG,KDPG,Michael AAF,40.233334,-112.75,4908,,America/Denver,DPG,US,Grantsville,Utah,Tooele County,AP
 DPL,RPMG,Dipolog Airport,8.602411799999999,123.34199697345741,29,http://www.dipologcity.com/AccommodationsDipolog%20Airport.htm,Asia/Manila,DPL,PH,Dipolog,Zamboanga Peninsula,Province of Zamboanga del Norte,AP
 DPO,YDPO,Devonport Airport,-41.1717979,146.42759229572462,29,http://www.tasports.com.au/infrastructure/devonport_airport.html,Australia/Hobart,DPO,AU,,,,AP
 DPP,,Datia Airport,25.649972,78.503167,779,,Asia/Kolkata,DPP,IN,,,,AP
 DPS,WADD,Ngurah Rai International Airport,-8.7458582,115.16733897840365,36,http://www.angkasapura1.co.id/eng/location/bali.htm,Asia/Makassar,DPS,ID,Kelanabian,Bali,,AP
-DPT,UEBD,Deputatsky,69.39220535000001,139.88914014647418,889,,Asia/Yakutsk,DPT,RU,Deputatsky,Sakha,Ust'-Yanskiy Rayon,AP
+DPT,UEBD,Deputatsky,69.39220535000001,139.88914014647418,889,,Asia/Vladivostok,DPT,RU,Deputatsky,Sakha,Ust'-Yanskiy Rayon,AP
 DPU,,Dumpu,-5.883333,145.75,987,,Pacific/Port_Moresby,DPU,PG,,,,AP
 DQA,ZYDQ,Daqing Shi Airport,46.58736,125.22841,396,,Asia/Shanghai,DQA,CN,Wolitun,Heilongjiang Sheng,,AP
 DQM,OODQ,Duqm International Airport,19.502193249999998,57.64392817085982,367,http://www.omanairports.com/,Asia/Muscat,DQM,OM,,,,AP
@@ -2481,7 +2481,7 @@ FSZ,RJNS,Shizuoka Airport,34.796503799999996,138.18413707216476,383,http://www.m
 FTA,NVVF,Futuna Airport,-19.416668,170.25,0,,Pacific/Efate,FTA,VU,,,,AP
 FTE,SAWC,El Calafate Airport,-50.28083645,-72.05064458669506,620,http://www.aeropuertoelcalafate.com/en/,America/Argentina/Rio_Gallegos,FTE,AR,,,,AP
 FTI,NSFQ,Fitiuta,-14.2161361,-169.42350846539222,82,,Pacific/Pago_Pago,FTI,AS,,,,AP
-FTK,KFTK,Godman AAF,37.9,-85.95,770,,America/Chicago,FTK,US,Fort Knox,Kentucky,Hardin County,AP
+FTK,KFTK,Godman AAF,37.9,-85.95,770,,America/New_York,FTK,US,Fort Knox,Kentucky,Hardin County,AP
 FTU,FMSD,Marillac Airport,-25.04204875,46.95019958578181,32,,Indian/Antananarivo,FTU,MG,Fort Dauphin,Anosy,,AP
 FTW,KFTW,Meacham Field,32.75,-97.333336,636,http://meacham.com/,America/Chicago,FTW,US,,,,AP
 FTX,FCOO,Owando,-0.983333,16.008333,1059,,Africa/Brazzaville,FTX,CG,Owando,Cuvette,,AP
@@ -2871,7 +2871,7 @@ GXF,OYSY,Seiyun,15.96591155,48.789005860185995,2083,,Asia/Aden,GXF,YE,Al Hamdi,M
 GXG,FNNG,Negage,-7.783333,15.45,4160,,Africa/Luanda,GXG,AO,Camabatela,Cuanza Norte,,AP
 GXH,ZLXH,Gannan Xiahe Airport,34.819082699999996,102.62235479262483,10357,,Asia/Shanghai,GXH,CN,Nawu,Gansu Sheng,,AP
 GXM,WAGA,Kuala Kurun,-1.12707,113.87517,131,,Asia/Pontianak,GXM,ID,,,,AP
-GXQ,SCCY,Ten. Vidal,-45.58889,-72.09861,984,,America/Santiago,GXQ,CL,Coihaique,Aisen,Provincia de Coyhaique,AP
+GXQ,SCCY,Ten. Vidal,-45.58889,-72.09861,984,,America/Coyhaique,GXQ,CL,Coihaique,Aisen,Provincia de Coyhaique,AP
 GXX,FKKJ,Yagoua,10.3563758,15.2378592,1066,,Africa/Douala,GXX,CM,Yagoua,Far North,,AP
 GXY,KGXY,Weld County,40.416668,-104.7,4701,http://www.gxy.net/,America/Denver,GXY,US,Greeley,Colorado,Weld County,AP
 GYA,SLGY,Guayaramerin Airport,-10.83,-65.361664,459,,America/La_Paz,GYA,BO,Guayaramerin,El Beni,,AP
@@ -3194,7 +3194,7 @@ HWI,,SPB,58.11778,-134.75417,88,,America/Juneau,HWI,US,,,,AP
 HWK,YHAW,Wilpena Pound,-31.716667,138.41667,879,,Australia/Adelaide,HWK,AU,,,,AP
 HWN,FVWN,Hwange Nat Park,-19.3625,26.518333,3284,,Africa/Harare,HWN,ZW,Sua,Central,,AP
 HWO,KHWO,North Perry,26.0,-80.15,49,http://www.broward.org/airport/northperryairport/Pages/Default.aspx,America/New_York,HWO,US,Hollywood,Florida,Broward County,AP
-HXD,ZLDL,Delingha Airport,37.123800599999996,97.26338813123307,9366,,Asia/Urumqi,HXD,CN,Keluke,Qinghai Sheng,,AP
+HXD,ZLDL,Delingha Airport,37.123800599999996,97.26338813123307,9366,,Asia/Shanghai,HXD,CN,Keluke,Qinghai Sheng,,AP
 HXX,YHAY,Hay,-34.5311898,144.8326332,275,,Australia/Sydney,HXX,AU,Hay,New South Wales,Hay,AP
 HYA,KHYA,Barnstable Municipal Airport,41.6707658,-70.28439042526892,29,,America/New_York,HYA,US,Hyannis,Massachusetts,Barnstable County,AP
 HYC,EGTB,High Wycombe,51.61667,-0.75,508,,Europe/London,HYC,GB,High Wycombe,England,Buckinghamshire,AP
@@ -3296,7 +3296,7 @@ IHR,OIZI,Iran Shahr,27.228365,60.71806,1942,,Asia/Tehran,IHR,IR,Iranshahr,Sistan
 IHU,AYIH,Ihu,-7.898111050000001,145.39741327631762,26,,Pacific/Port_Moresby,IHU,PG,,,,AP
 IIA,EIMN,Inishmaan,53.093722650000004,-9.569016248449334,26,,Europe/Dublin,IIA,IE,,,,AP
 IIL,OICI,Ilaam Airport,33.58637,46.399235,4343,,Asia/Tehran,IIL,IR,Ilam,Ilam,,AP
-IIS,AYIA,Nissan Island,-4.333333,154.34166,0,,Pacific/Port_Moresby,IIS,PG,,,,AP
+IIS,AYIA,Nissan Island,-4.333333,154.34166,0,,Pacific/Bougainville,IIS,PG,,,,AP
 IJK,USII,Izhevsk Airport,56.836190450000004,53.463128329289745,406,,Europe/Samara,IJK,RU,Khokhryaki,Udmurtiya,,AP
 IJU,SSIJ,J. Batista Bos Filho Airport,-28.416668,-53.916668,1227,,America/Sao_Paulo,IJU,BR,Ijui,Rio Grande do Sul,Ijui,AP
 IJX,,Municipal,39.774166,-90.23722,606,,America/Chicago,IJX,US,Jacksonville,Illinois,Morgan County,AP
@@ -3442,7 +3442,7 @@ ITU,UHSI,Iturup,45.25471985,147.96086383247862,383,,Asia/Srednekolymsk,ITU,RU,Ku
 IUE,NIUE,Hanan Airport,-19.0804765,-169.92138016169685,167,,Pacific/Niue,IUE,NU,Alofi,,,AP
 IUL,WABE,Ilu,-3.7065730500000003,138.20039368553904,6358,,Asia/Jayapura,IUL,ID,,,,AP
 IUP,,Lorenzo Airport,-7.1726927603202,-59.8393706089647,616,,America/Manaus,IUP,BR,Apui,,,AP
-IUS,,Inus,-5.816667,155.16667,147,,Pacific/Port_Moresby,IUS,PG,,,,AP
+IUS,,Inus,-5.816667,155.16667,147,,Pacific/Bougainville,IUS,PG,,,,AP
 IVA,FMNZ,Ambanja,-13.6446652,48.4565628,45,,Indian/Antananarivo,IVA,MG,Ambanja,Diana,,AP
 IVC,NZNV,Invercargill Airport,-46.416380000000004,168.32427540446304,22,http://www.invercargillairport.co.nz/index.htm,Pacific/Auckland,IVC,NZ,Invercargill,Southland,Invercargill City,AP
 IVG,LYBR,Ivangrad,42.8390007,19.8619995,2267,,Europe/Podgorica,IVG,ME,Berane,Berane,,AP
@@ -3624,7 +3624,7 @@ JRH,VEJT,Rowriah Airport,26.72934295,94.1720966824326,311,http://aai.aero/allAir
 JRJ,,Ganzhou Ruijin Airport,25.9608,116.0775,765,,Asia/Shanghai,JRJ,CN,,,,AP
 JRN,SWJU,Juruena,-10.314160600000001,-58.49488557867951,525,,America/Cuiaba,JRN,BR,,,,AP
 JRO,HTKJ,Kilimanjaro International Airport,-3.4280793999999997,37.076288891574904,2932,http://www.kilimanjaroairport.co.tz/,Africa/Dar_es_Salaam,JRO,TZ,Merelani,Arusha,,AP
-JRT,,Juruti Airport,-2.1866669655,-56.0902786255,0,,America/Manaus,JRT,BR,Juruti,Para,Juruti,AP
+JRT,,Juruti Airport,-2.1866669655,-56.0902786255,0,,America/Santarem,JRT,BR,Juruti,Para,Juruti,AP
 JSA,VIJR,Jaisalmer,26.916668,70.9,751,,Asia/Kolkata,JSA,IN,Jaisalmer,Rajasthan,Jaisalmer,AP
 JSB,SWBE,Walfrido Salmito de Almeida Airport,-4.05,-40.883333,2874,,America/Fortaleza,JSB,BR,São Benedito,Ceará,,AP
 JSH,LGST,Sitia Airport,35.2161444,26.100884020397434,376,,Europe/Athens,JSH,GR,Siteia,Crete,Nomos Lasithiou,AP
@@ -3672,7 +3672,7 @@ KAB,FVKB,Kariba,-16.517941,28.888200702488827,1706,,Africa/Harare,KAB,ZW,Kariba,
 KAC,OSKL,Kameshly Airport,37.031025,41.20556,1480,,Asia/Damascus,KAC,SY,Al Qamishli,Al-Hasakah,,AP
 KAD,DNKA,Kaduna Airport,10.595833,7.440278,2073,http://www.faannigeria.org/nigeria-airport.php?airport=10,Africa/Lagos,KAD,NG,Kaduna,Kaduna,,AP
 KAE,,SPB,56.966667,-133.95,0,,America/Sitka,KAE,US,,,,AP
-KAF,,Karato,-6.283333,155.35,109,,Pacific/Port_Moresby,KAF,PG,,,,AP
+KAF,,Karato,-6.283333,155.35,109,,Pacific/Bougainville,KAF,PG,,,,AP
 KAG,RKNN,Gangneung,37.763768,128.953031,35,,Asia/Seoul,KAG,KR,,,,AP
 KAI,SYKA,Kaieteur,5.883333,-60.619446,1520,,America/Guyana,KAI,GY,,,,AP
 KAJ,EFKI,Kajaani Airport,64.2834484,27.6784449,483,https://www.finavia.fi/en/kajaani/,Europe/Helsinki,KAJ,FI,Kajaani,Kainuu,Kajaani,AP
@@ -3847,7 +3847,7 @@ KIA,,Kaiapit,-6.266667,146.25,1030,,Pacific/Port_Moresby,KIA,PG,,,,AP
 KIB,KIB,SPB,55.893612,-159.5675,0,,America/Anchorage,KIB,US,,,,AP
 KIC,KKIC,Mesa Del Rey,36.22833355,-121.1209996416406,370,http://www.kingcity.com/index.php?option=com_content&task=view&id=39&Itemid=112,America/Los_Angeles,KIC,US,King City,California,Monterey County,AP
 KID,ESMK,Kristianstad Airport,55.920444950000004,14.087236141896444,76,,Europe/Stockholm,KID,SE,Degeberga,Skane,Kristianstads Kommun,AP
-KIE,AYIQ,Aropa,-6.304755,155.7252866,20,,Pacific/Port_Moresby,KIE,PG,Kieta,Bougainville,,AP
+KIE,AYIQ,Aropa,-6.304755,155.7252866,20,,Pacific/Bougainville,KIE,PG,Kieta,Bougainville,,AP
 KIF,CNM5,Kingfisher Lake,53.01166125,-89.85188116702054,866,,America/Winnipeg,KIF,CA,,,,AP
 KIG,,Koinghaas,-30.2,17.266666,228,,Africa/Johannesburg,KIG,ZA,Garies,Northern Cape,Namakwa District Municipality,AP
 KIH,OIBK,Kish International Airport,26.5299696,53.97501298963428,101,,Asia/Tehran,KIH,IR,Kish,Hormozgan,,AP
@@ -3977,7 +3977,7 @@ KNZ,GAKA,Kenieba,12.8410617,-11.2510981,449,,Africa/Bamako,KNZ,ML,Dire,,,AP
 KOA,PHKO,Kona International Airport at Keahole,19.743906,-156.0422959812206,47,,Pacific/Honolulu,KOA,US,,,,AP
 KOC,NWWK,Koumac,-20.5,164.41667,42,,Pacific/Noumea,KOC,NC,Koumac,North Province,Koumac,AP
 KOD,,Kotabangun,-0.266667,116.583336,13,,Asia/Makassar,KOD,ID,Sebulu,East Kalimantan,,AP
-KOE,WATT,El Tari Airport,-10.1714871,123.6665131860189,335,,Asia/Dili,KOE,ID,Penfui,East Nusa Tenggara,,AP
+KOE,WATT,El Tari Airport,-10.1714871,123.6665131860189,335,,Asia/Makassar,KOE,ID,Penfui,East Nusa Tenggara,,AP
 KOF,FAKP,Komatipoort,-25.4405985,31.9300219,541,,Africa/Johannesburg,KOF,ZA,,,,AP
 KOG,,Khong,15.566667,105.816666,0,,Asia/Vientiane,KOG,LA,Khong Chiam,Changwat Ubon Ratchathani,,AP
 KOH,YKLA,Koolatah,-15.966667,142.41667,0,,Australia/Brisbane,KOH,AU,,,,AP
@@ -4082,7 +4082,7 @@ KTG,WIOK,Ketapang Airport,-1.833333,109.98333,46,,Asia/Pontianak,KTG,ID,Ketapang
 KTH,AK56,SPB,59.966667,-158.33333,304,,America/Anchorage,KTH,US,,,,AP
 KTI,VDKT,Kratie,12.5,106.05,0,,Asia/Phnom_Penh,KTI,KH,Kratie,Kratie,,AP
 KTJ,HKTB,Kichwa Tembo Airport,-1.263508,35.027596,0,,Africa/Nairobi,KTJ,KE,Narok,,,AP
-KTK,,Kanua,-5.338889,154.75,60,,Pacific/Port_Moresby,KTK,PG,,,,AP
+KTK,,Kanua,-5.338889,154.75,60,,Pacific/Bougainville,KTK,PG,,,,AP
 KTL,HKKT,Kitale Airport,0.97257645,34.95890481081758,6070,,Africa/Nairobi,KTL,KE,Kitale,Trans Nzoia,,AP
 KTM,VNKT,Tribhuvan International Airport,27.6939119,85.3582197389141,4390,http://www.tiairport.com.np/index.php,Asia/Kathmandu,KTM,NP,,,,AP
 KTN,PAKT,Ketchikan International Airport,55.353764749999996,-131.7083563288072,89,,America/Sitka,KTN,US,,,,AP
@@ -4148,7 +4148,7 @@ KWP,KWP,Village SPB,57.766945,-153.55,0,,America/Anchorage,KWP,US,,,,AP
 KWR,,Kwai Harbour,-8.566667,160.73334,0,,Pacific/Guadalcanal,KWR,SB,,,,AP
 KWS,AGKW,Kwailabesi Aerodrom,41.350193,-71.8069,52,,Pacific/Guadalcanal,KWS,SB,,,,AP
 KWT,PFKW,Kwethluk Airport,60.7931676,-161.4412536,25,,America/Anchorage,KWT,US,,,,AP
-KWV,,Kurwina,-6.183333,155.33333,65,,Pacific/Port_Moresby,KWV,PG,,,,AP
+KWV,,Kurwina,-6.183333,155.33333,65,,Pacific/Bougainville,KWV,PG,,,,AP
 KWX,,Kiwai Island,-8.583333,143.41667,30,,Pacific/Port_Moresby,KWX,PG,,,,AP
 KWY,,Kiwayu,-2.016667,41.266666,21,,Africa/Nairobi,KWY,KE,,,,AP
 KWZ,FZQM,Kolwezi,-10.7663435,25.507373712208576,5007,,Africa/Lubumbashi,KWZ,CD,Kolwezi,Katanga,,AP
@@ -4159,7 +4159,7 @@ KXE,FAKD,Klerksdorp,-26.870343849999998,26.72008605043584,4444,,Africa/Johannesb
 KXF,NFNO,Koro Island,-17.333332,179.83333,358,,Pacific/Fiji,KXF,FJ,,,,AP
 KXK,UHKK,Khurba Airport,50.40795985,136.93794822104104,92,,Asia/Vladivostok,KXK,RU,Khurba,Khabarovsk Krai,,AP
 KXO,HUKI,Kisoro Airport,-1.283333,29.719444,6200,,Africa/Kampala,KXO,UG,,,,AP
-KXR,,Karoola,-5.15,154.58333,52,,Pacific/Port_Moresby,KXR,PG,,,,AP
+KXR,,Karoola,-5.15,154.58333,52,,Pacific/Bougainville,KXR,PG,,,,AP
 KXU,NTKT,Katiu,-16.3393993,-144.4029999,7,,Pacific/Tahiti,KXU,PF,,,,AP
 KYA,LTAN,Konya Airport,37.98569035,32.57541721017705,3392,http://www.konya.dhmi.gov.tr/havaalanlari/default.aspx?hv=28,Europe/Istanbul,KYA,TR,Asagipinarbasi,Konya,,AP
 KYB,YKBA,Ken's Bore,-22.156944,116.157222,728,,Australia/Perth,KYB,AU,,,,AP
@@ -4344,7 +4344,7 @@ LHG,YLRD,Lightning Ridge,-29.4531612,147.980323605421,540,,Australia/Sydney,LHG,
 LHI,WAJL,Lereh,-3.133333,139.9,820,,Asia/Jayapura,LHI,ID,Genyem,Papua,,AP
 LHK,ZHGH,Guanghua,32.266666,111.63333,0,,Asia/Shanghai,LHK,CN,Gucheng Chengguanzhen,Hubei,,AP
 LHN,,Lishan,23.433332,121.3,0,,Asia/Taipei,LHN,TW,Hualian,Taiwan,Hualien,AP
-LHP,,Lehu,-6.5,155.7,1770,,Pacific/Port_Moresby,LHP,PG,,,,AP
+LHP,,Lehu,-6.5,155.7,1770,,Pacific/Bougainville,LHP,PG,,,,AP
 LHR,EGLL,London Heathrow Airport,51.46773895,-0.4587800741571181,83,http://www.heathrowairport.com/,Europe/London,LON,GB,West Drayton,England,Greater London,AP
 LHS,SAVH,Las Heras,-32.85,-68.816666,1082,,America/Argentina/Rio_Gallegos,LHS,AR,,,,AP
 LHU,,Lianshulu,-18.1163087,23.3924459,3143,,Africa/Windhoek,LHU,NA,,,,AP
@@ -5191,7 +5191,7 @@ MVE,KMVE,Montevideo-Chippewa,44.96828215,-95.70993869562936,997,,America/Chicago
 MVF,SBMS,Dixsept Rosado,-5.166667,-37.25,78,,America/Fortaleza,MVF,BR,Mossoro,Rio Grande do Norte,Mossoro,AP
 MVG,,Mevang,0.116667,11.083333,1102,,Africa/Libreville,MVG,GA,Ndjole,Moyen-Ogooue,,AP
 MVH,,Macksville,-30.75,152.9,29,,Australia/Sydney,MVH,AU,Macksville,New South Wales,Nambucca Shire,AP
-MVI,,Manetai,-6.0,155.33333,472,,Pacific/Port_Moresby,MVI,PG,,,,AP
+MVI,,Manetai,-6.0,155.33333,472,,Pacific/Bougainville,MVI,PG,,,,AP
 MVK,YMUK,Mulka,-27.25,138.0,114,,Australia/Adelaide,MVK,AU,,,,AP
 MVL,KMVL,Morrisville-Stowe,44.53400725,-72.61420790118751,669,,America/New_York,MVL,US,Morrisville,Vermont,Lamoille County,AP
 MVM,,Monument Valley,36.702778,-110.23333,5718,,America/Shiprock,MVM,US,Kayenta,Arizona,Navajo County,AP
@@ -5521,7 +5521,7 @@ NPE,NZNR,Hawkes Bay Airport,-39.46667,176.87225,16,http://www.hawkesbay-airport.
 NPG,,Nipa,-6.133333,143.36667,5931,,Pacific/Port_Moresby,NPG,PG,,,,AP
 NPH,U14,Nephi,39.7250461,-111.8659778,5016,http://nephi.utah.gov/airport/,America/Denver,NPH,US,Nephi,Utah,Juab County,AP
 NPL,NZNP,New Plymouth Airport,-39.00578615,174.1832892043154,82,,Pacific/Auckland,NPL,NZ,Waitara,Taranaki,New Plymouth District,AP
-NPO,WIOG,Nangapinoh,-0.3484114,111.74578514539873,82,,Asia/Makassar,NPO,ID,Kenyau,West Kalimantan,,AP
+NPO,WIOG,Nangapinoh,-0.3484114,111.74578514539873,82,,Asia/Pontianak,NPO,ID,Kenyau,West Kalimantan,,AP
 NPP,YNPB,Napperby,-22.5,132.68333,2129,,Australia/Darwin,NPP,AU,,,,AP
 NPR,SJNP,Novo Progresso Municipal,-7.125833,-55.400833,751,,America/Santarem,NPR,BR,,,,AP
 NPT,KUUU,State,41.530834,-71.2825,118,,America/New_York,NPT,US,Newport East,Rhode Island,Newport County,AP
@@ -5537,7 +5537,7 @@ NQX,KNQX,Key West NAS /Boca Chica Field (private U. S. Navy ),24.55,-81.8,39,htt
 NQY,EGHQ,Newquay Cornwall Airport,50.441430499999996,-4.996334942901752,324,http://www.newquaycornwallairport.com/,Europe/London,NQY,GB,Saint Columb Major,England,Cornwall,AP
 NQZ,UACC,Nursultan Nazarbayev International Airport,51.0258535,71.46419813232808,1141,,Asia/Almaty,NQZ,KZ,Nur-Sultan,Akmola,Esil-District,AP
 NRA,YNAR,Narrandera,-34.7041288,146.5117954,436,,Australia/Sydney,NRA,AU,Narrandera,New South Wales,Narrandera,AP
-NRB,KNRB,Mayport Naval Station (Adm David L Mcdonald Field),30.39137,-81.42452,13,http://www.cnic.navy.mil/regions/cnrse/installations/ns_mayport.html,America/Chicago,NRB,US,,,,AP
+NRB,KNRB,Mayport Naval Station (Adm David L Mcdonald Field),30.39137,-81.42452,13,http://www.cnic.navy.mil/regions/cnrse/installations/ns_mayport.html,America/New_York,NRB,US,,,,AP
 NRC,KNRC,Aux Field,37.38333,-121.1,164,,America/Los_Angeles,NRC,US,Patterson,California,Stanislaus County,AP
 NRD,EDWY,Norderney,53.833332,7.166667,0,,Europe/Berlin,NRD,DE,Norderney,Lower Saxony,,AP
 NRE,WAPG,Namrole,-3.8553334,126.70050982463769,19,,Asia/Jayapura,NRE,ID,Leksula,Maluku,,AP
@@ -5688,7 +5688,7 @@ ODN,WBGI,Long Seridan Airport,4.033333,115.066666,1837,,Asia/Kuching,ODN,MY,Bang
 ODO,UIKB,Bodaybo Airport,57.8652039,114.23895228377594,954,,Asia/Irkutsk,ODO,RU,Bodaybo,Irkutsk,,AP
 ODR,YORV,Ord River,-17.5,128.8,633,,Australia/Perth,ODR,AU,,,,AP
 ODS,UKOO,Odessa International Airport,46.42729675,30.671640336265803,164,http://www.airport.od.ua/,Europe/Kiev,ODS,UA,Odessa,Odessa,,AP
-ODT,KODO,Odessa-Schlemeyer Field,31.921389,-102.386944,3004,,America/Phoenix,ODT,US,Odessa,Texas,,AP
+ODT,KODO,Odessa-Schlemeyer Field,31.921389,-102.386944,3004,,America/Chicago,ODT,US,Odessa,Texas,,AP
 ODW,KOKH,Oak Harbor,48.25139,-122.68611,95,,America/Los_Angeles,ODW,US,Coupeville,Washington,Island County,AP
 ODY,VLOS,Oudomxay Airport,20.583332,104.166664,3822,,Asia/Vientiane,ODY,LA,Viangxai,Houaphan,,AP
 OEC,WPOC,Ocussi,-9.205,124.34167,26,,Asia/Dili,OEC,TL,Pante Makasar,Oecusse,,AP
@@ -5733,7 +5733,7 @@ OIM,RJTO,Oshima,34.7827315,139.3606535,124,,Asia/Tokyo,OIM,JP,Ito,Shizuoka,,AP
 OIR,RJEO,Okushiri Airport,42.166668,139.51666,0,,Asia/Tokyo,OIR,JP,Kamiiso,Hokkaido,,AP
 OIT,RJFO,Oita Airport,33.48025315,131.73595976930255,39,,Asia/Tokyo,OIT,JP,Kitsuki,Oita,,AP
 OJC,KOJC,Johnson Executive,38.8483415,-94.738015,1036,http://www.jocogov.org/dept/airport-commission/executive-airport,America/Chicago,MKC,US,Olathe,Kansas,Johnson County,AP
-OJU,,Tanjung Api Airport,-0.864417,121.623083,78,,Asia/Jakarta,OJU,ID,,,,AP
+OJU,,Tanjung Api Airport,-0.864417,121.623083,78,,Asia/Makassar,OJU,ID,,,,AP
 OKA,ROAH,Naha Airport,26.1966997,127.6489520891715,32,http://www.naha-airport.co.jp/,Asia/Tokyo,OKA,JP,Tomigusuku,Okinawa,,AP
 OKB,YORC,Fraser Island,-25.25,153.16667,577,,Australia/Brisbane,OKB,AU,Urangan,Queensland,Fraser Coast,AP
 OKC,KOKC,Will Rogers World Airport,35.3848053,-97.60534425082406,1299,http://www.flyokc.com,America/Chicago,OKC,US,,,,AP
@@ -5752,7 +5752,7 @@ OKO,RJTY,Yokota AFB,35.75,139.35,403,,Asia/Tokyo,TYO,JP,Fussa,Tokyo,,AP
 OKP,AYOJ,Oksapmin,-5.25,142.08333,6669,,Pacific/Port_Moresby,OKP,PG,,,,AP
 OKQ,WAKO,Okaba,-8.09474415,139.72263530699698,29,,Asia/Jayapura,OKQ,ID,Kimaam,Papua,,AP
 OKR,YYKI,Yorke Island,-9.75350265,143.40680922150324,29,,Australia/Brisbane,OKR,AU,,,,AP
-OKS,KOKS,Oshkosh,41.4,-102.35,3346,http://www.ci.oshkosh.ne.us/airport.asp,America/Chicago,OKS,US,Oshkosh,Nebraska,Garden County,AP
+OKS,KOKS,Oshkosh,41.4,-102.35,3346,http://www.ci.oshkosh.ne.us/airport.asp,America/Denver,OKS,US,Oshkosh,Nebraska,Garden County,AP
 OKT,UWUK,Oktiabrskij,54.433334,53.38333,318,,Asia/Yekaterinburg,OKT,RU,Oktyabr'skiy,Bashkortostan,,AP
 OKU,FYMO,Mokuti Lodge,-18.8149418,17.0524599,3635,,Africa/Windhoek,OKU,NA,,,,AP
 OKV,AYOF,Okao,-5.556893049999999,141.0320208205246,416,,Pacific/Port_Moresby,OKV,PG,,,,AP
@@ -5903,7 +5903,7 @@ OTS,,Anacortes,48.4974928,-122.66173193624057,219,,America/Los_Angeles,OTS,US,An
 OTT,,Andre Maggi,-9.902215,-58.581287,921,,America/Cuiaba,OTT,BR,Aripuana,Mato Grosso,Colniza,AP
 OTU,SKOT,Otu,7.01078885,-74.71545480613989,2093,,America/Bogota,OTU,CO,Segovia,Antioquia,,AP
 OTV,AGGQ,Ontong Java,-5.513889,159.52278,26,,Pacific/Guadalcanal,OTV,SB,,,,AP
-OTY,,Oria,-6.6,155.76666,469,,Pacific/Port_Moresby,OTY,PG,,,,AP
+OTY,,Oria,-6.6,155.76666,469,,Pacific/Bougainville,OTY,PG,,,,AP
 OTZ,PAOT,Ralph Wien Memorial Airport,66.8836843,-162.61074661016386,29,,America/Nome,OTZ,US,,,,AP
 OUA,DFFD,Ouagadougou International Airport,12.350413150000001,-1.5124424971595523,1003,,Africa/Ouagadougou,OUA,BF,Ouagadougou,Centre,Kadiogo Province,AP
 OUD,GMFO,Les Angades Airport,34.783333,-1.933333,1522,,Africa/Casablanca,OUD,MA,Oujda,Oriental,Oujda-Angad,AP
@@ -6224,7 +6224,7 @@ PNP,AYGR,Girua Airport,-8.80380505,148.31082121223585,265,,Pacific/Port_Moresby,
 PNQ,VAPO,Pune Airport,18.58033,73.91838555259571,1912,,Asia/Kolkata,PNQ,IN,Lohogaon,Maharashtra,Pune Division,AP
 PNR,FCPP,Pointe Noire Airport,-4.81575645,11.886634070093734,95,,Africa/Brazzaville,PNR,CG,Pointe-Noire,Pointe-Noire,,AP
 PNS,KPNS,Pensacola International Airport,30.4725975,-87.18808592919096,75,http://www.flypensacola.com/,America/Chicago,PNS,US,Ferry Pass,Florida,Escambia County,AP
-PNT,SCNT,Teniente J. Gallardo,-51.683334,-72.51667,209,,America/Santiago,PNT,CL,Puerto Natales,Magallanes,,AP
+PNT,SCNT,Teniente J. Gallardo,-51.683334,-72.51667,209,,America/Punta_Arenas,PNT,CL,Puerto Natales,Magallanes,,AP
 PNU,U55,Panguitch,37.848623,-112.392345,6738,http://panguitch.com/business-directory/1300/panguitch-municipal-airport/,America/Denver,PNU,US,Panguitch,Utah,Garfield County,AP
 PNV,EYPP,Panevezys,55.733334,24.383333,190,,Europe/Vilnius,PNV,LT,Panevezys,Panevezys,Panevezys City,AP
 PNX,KGYI,Grayson County,33.63889,-96.611115,738,http://www.northtexasregionalairport.com/,America/Chicago,PNX,US,Sherman,Texas,Grayson County,AP
@@ -6325,7 +6325,7 @@ PSP,KPSP,Palm Springs International Airport,33.83033915,-116.50964534531111,459,
 PSQ,9N2,SPB,39.868057,-75.24861,19,http://www.phillyseaplanebase.com/,America/New_York,PHL,US,Paulsboro,New Jersey,Gloucester County,AP
 PSR,LIBP,Abruzzo Airport,42.4321436,14.186080677809038,26,http://www.abruzzo-airport.it/eng/index.php,Europe/Rome,PSR,IT,Sambuceto,Abruzzo,Provincia di Chieti,AP
 PSS,SARP,Posadas Airport,-27.391727449999998,-55.966770332177454,436,,America/Argentina/Cordoba,PSS,AR,Posadas,Misiones,Departamento de Capital,AP
-PSU,WIOP,Putussibau Airport,0.8355697,112.93713061532932,95,,Asia/Makassar,PSU,ID,Kapit,Sarawak,,AP
+PSU,WIOP,Putussibau Airport,0.8355697,112.93713061532932,95,,Asia/Pontianak,PSU,ID,Kapit,Sarawak,,AP
 PSV,EGSZ,Papa Stour,60.321701,-1.69306,32,,Europe/London,SDZ,GB,,,,AP
 PSW,SNOS,Passos,-20.716667,-46.61667,2427,,America/Sao_Paulo,PSW,BR,Passos,Minas Gerais,Passos,AP
 PSX,KPSX,Palacios,28.7,-96.25,39,http://cityofpalacios.org/airport/,America/Chicago,PSX,US,Palacios,Texas,Matagorda County,AP
@@ -6367,7 +6367,7 @@ PUK,NTGQ,Pukarua,-18.2956009,-137.0169983,22,,Pacific/Tahiti,PUK,PF,,,,AP
 PUL,83Q,Poulsbo,47.7341171,-122.648084,6,http://www.portofpoulsbo.com/seaplane-base/,America/Los_Angeles,PUL,US,Poulsbo,Washington,Kitsap County,AP
 PUN,FZOP,Punia,-1.3902988,26.3483146,1745,,Africa/Lubumbashi,PUN,CD,Kindu,Maniema,,AP
 PUP,DFCP,Po,11.183333,-1.166667,1076,,Africa/Ouagadougou,PUP,BF,,,,AP
-PUQ,SCCI,Pres Ibanez Airport,-53.005356,-70.84307,65,,America/Santiago,PUQ,CL,,,,AP
+PUQ,SCCI,Pres Ibanez Airport,-53.005356,-70.84307,65,,America/Punta_Arenas,PUQ,CL,,,,AP
 PUR,SLPR,Puerto Rico,-11.1125,-67.52,600,,America/La_Paz,PUR,BO,,,,AP
 PUS,RKPK,Gimhae International Airport,35.1800774,128.93640137086572,39,http://gimhae.airport.co.kr/eng/index.jsp,Asia/Seoul,PUS,KR,Kimhae,Gyeongsangnam-do,,AP
 PUT,VOPN,Puttaprathe,14.133333,77.78333,1535,,Asia/Kolkata,PUT,IN,Puttaparthi,Andhra Pradesh,Anantapur,AP
@@ -6487,7 +6487,7 @@ RAR,NCRG,Rarotonga Airport,-21.201722349999997,-159.80567804613287,19,,Pacific/R
 RAS,OIGG,Rasht Airport,37.32402085,49.6103959243627,-42,http://rasht.airport.ir/HomePage.aspx?site=rasht.airport&lang=fa-IR&tabid=0,Asia/Tehran,RAS,IR,Rasht,Gilan,,AP
 RAT,USNR,Raduzhnyi,62.5,77.0,295,,Asia/Yekaterinburg,RAT,RU,Raduzhny,Khanty-Mansiyskiy Avtonomnyy Okrug,,AP
 RAV,SKCN,Cravo Norte,6.316667,-70.183334,429,,America/Bogota,RAV,CO,Cravo Norte,Arauca,,AP
-RAW,,Arawa,-6.22072885,155.5712068948912,22,,Pacific/Port_Moresby,RAW,PG,,,,AP
+RAW,,Arawa,-6.22072885,155.5712068948912,22,,Pacific/Bougainville,RAW,PG,,,,AP
 RAX,AYYO,Oram,-9.63285215,148.0483454335737,3467,,Pacific/Port_Moresby,RAX,PG,,,,AP
 RAZ,OPRT,Rawala Kot,33.841667,73.833336,5521,,Asia/Karachi,RAZ,PK,Rawala Kot,Azad Kashmir,,AP
 RBA,GMME,Sale Airport,34.036137,-6.748619,324,,Africa/Casablanca,RBA,MA,Sale,Rabat-Sale-Zemmour-Zaer,,AP
@@ -6834,7 +6834,7 @@ SAZ,GLST,Sasstown,4.6816147,-8.4344961,68,,Africa/Monrovia,SAZ,LR,Barclayville,G
 SBA,KSBA,Santa Barbara Municipal Airport,34.42738475,-119.84313935656505,16,,America/Los_Angeles,SBA,US,Goleta,California,Santa Barbara County,AP
 SBB,SVSB,Santa Barbara Ba,7.783333,-71.166664,583,,America/Caracas,SBB,VE,Santa Barbara,Barinas,Municipio Ezequiel Zamora,AP
 SBC,AYSO,Selbang,-5.3150755,141.75206670032964,5052,,Pacific/Port_Moresby,SBC,PG,,,,AP
-SBD,KSBD,Norton AFB,34.095996850000006,-117.23456910141377,1105,http://sbdairport.com/,America/Whitehorse,SBD,US,Highland,California,San Bernardino County,AP
+SBD,KSBD,Norton AFB,34.095996850000006,-117.23456910141377,1105,http://sbdairport.com/,America/Los_Angeles,SBD,US,Highland,California,San Bernardino County,AP
 SBE,AYSA,Suabi,-6.1042883,142.27852281829365,400,,Pacific/Port_Moresby,SBE,PG,,,,AP
 SBF,OADS,Sardeh Band,33.61667,68.53333,7795,,Asia/Kabul,SBF,AF,Ghazni,Ghazni,,AP
 SBG,WITN,Maimun Saleh,5.55,95.333336,16,,Asia/Jakarta,SBG,ID,Lambaro,Aceh,,AP
@@ -6852,7 +6852,7 @@ SBR,YSII,Saibai Island,-9.379058950000001,142.62580939318673,22,,Australia/Brisb
 SBS,KSBS,Steamboat Springs,40.51690415,-106.86574518347439,6860,,America/Denver,SBS,US,Steamboat Springs,Colorado,Routt County,AP
 SBT,USDA,Sabetta,72.1028,71.25,101,,Asia/Dushanbe,SBT,RU,,,,AP
 SBU,FASB,Springbok,-29.69107455,17.93317570001623,2627,,Africa/Johannesburg,SBU,ZA,Springbok,Northern Cape,Namakwa District Municipality,AP
-SBV,AYSH,Sabah,-5.333333,155.01666,0,,Pacific/Port_Moresby,SBV,PG,Buka,Bougainville,,AP
+SBV,AYSH,Sabah,-5.333333,155.01666,0,,Pacific/Bougainville,SBV,PG,Buka,Bougainville,,AP
 SBW,WBGS,Sibu Airport,2.2626938,111.98448157700102,65,,Asia/Kuching,SBW,MY,Sibu,Sarawak,,AP
 SBX,KSBX,Shelby,48.540408299999996,-111.87008393375243,3405,,America/Denver,SBX,US,Shelby,Montana,Toole County,AP
 SBY,KSBY,Wicomico Regional Airport,38.33941605,-75.51010495530244,55,,America/New_York,SBY,US,Salisbury,Maryland,Wicomico County,AP
@@ -7101,7 +7101,7 @@ SLX,MBSY,Salt Cay,21.33455605,-71.19947991592187,26,,America/Grand_Turk,SLX,TC,,
 SLY,USDD,Salekhard Airport,66.59208125,66.59242800431481,209,,Asia/Yekaterinburg,SLY,RU,Salekhard,Yamalo-Nenetskiy Avtonomnyy Okrug,,AP
 SLZ,SBSL,Marechal Cunha Machado International Airport,-2.58899115,-44.23940764493366,111,,America/Fortaleza,SLZ,BR,Sao Luis,Maranhao,Sao Luis,AP
 SMA,LPAZ,Vila Do Porto Airport,36.966667,-25.1,679,,Atlantic/Azores,SMA,PT,Vila Franca do Campo,Azores,Vila Franca do Campo,AP
-SMB,SCSB,Cerro Sombrero,-52.738335,-69.34278,85,,America/Santiago,SMB,CL,Rio Gallegos,Santa Cruz,,AP
+SMB,SCSB,Cerro Sombrero,-52.738335,-69.34278,85,,America/Punta_Arenas,SMB,CL,Rio Gallegos,Santa Cruz,,AP
 SMC,,Santa Maria,8.166667,-77.05,26,,America/Bogota,SMC,CO,,,,AP
 SMD,KSMD,Smith Field,41.066666,-85.15,784,https://fwairport.com/smith-field/,America/Indiana/Indianapolis,FWA,US,Fort Wayne,Indiana,Allen County,AP
 SME,KSME,Pulaski County,37.083332,-84.6,931,,America/New_York,SME,US,Somerset,Kentucky,Pulaski County,AP
@@ -7204,7 +7204,7 @@ SQC,YSCR,Southern Cross,-31.25,119.35,1148,,Australia/Perth,SQC,AU,,,,AP
 SQD,ZSSR,Shangrao Sanqingshan Airport,28.37956695,117.96398931725957,331,,Asia/Shanghai,SQD,CN,Xuri,Jiangxi Sheng,,AP
 SQE,,San Luis De Pale,-12.066667,-77.0,784,,America/Bogota,SQE,CO,San Luis,Lima,Lima,AP
 SQF,,Solano,2.0,-66.96667,374,,America/Bogota,SQF,CO,,,,AP
-SQG,WIOS,Sorong Airport,0.083333,111.583336,65,,Asia/Makassar,SQG,ID,Simanggang,Sarawak,,AP
+SQG,WIOS,Sorong Airport,0.083333,111.583336,65,,Asia/Pontianak,SQG,ID,Simanggang,Sarawak,,AP
 SQH,VVNS,Na-San,21.215353,104.0348576,2040,,Asia/Ho_Chi_Minh,SQH,VN,Thi Tran Hat Lot,Son La,,AP
 SQI,KSQI,Whiteside County,41.743649149999996,-89.66774129514164,620,http://www.visitrockfalls.com/visitor-s-guide/airport/whiteside-county-airport.html,America/Chicago,SQI,US,Rock Falls,Illinois,Whiteside County,AP
 SQJ,ZSSM,Sanming Shaxian Airport,26.4254583,117.83500979652453,800,,Asia/Shanghai,SQJ,CN,Langkou,Fujian,,AP
@@ -7366,7 +7366,7 @@ SWR,AYZI,Silur,-4.533333,153.05,282,,Pacific/Port_Moresby,SWR,PG,,,,AP
 SWS,EGFH,Swansea Airport,51.60422715,-4.069261043742652,288,https://www.swansea-airport.wales/,Europe/London,SWS,GB,Fairwood Common,Wales,City and County of Swansea,AP
 SWT,UNSS,Strezhevoy Airport,60.5,77.0,131,,Asia/Novosibirsk,SWT,RU,Izluchinsk,Khanty-Mansiyskiy Avtonomnyy Okrug,,AP
 SWU,RKSW,Suwon,37.283333,127.01667,144,,Asia/Seoul,SWU,KR,Suwon-si,Gyeonggi-do,,AP
-SWV,UHMW,Severo-Evensk Airport,61.922587899999996,159.22741991819004,0,,Asia/Karachi,SWV,RU,Evensk,Magadan,,AP
+SWV,UHMW,Severo-Evensk Airport,61.922587899999996,159.22741991819004,0,,Asia/Magadan,SWV,RU,Evensk,Magadan,,AP
 SWW,KSWW,Sweetwater,32.466667,-100.4,2089,http://www.flyavenger.com/,America/Chicago,SWW,US,Sweetwater,Texas,Nolan County,AP
 SWX,FBSW,Shakawe,-18.373261149999998,21.8361789268602,3277,http://www.dca.gov.bw/index.php?sectid=248,Africa/Gaborone,SWX,BW,Shakawe,North West,,AP
 SWY,WMBA,Sitiawan,4.22234085,100.69948385000001,42,,Asia/Kuala_Lumpur,SWY,MY,Lumut,Perak,,AP
@@ -7740,7 +7740,7 @@ TNI,VIST,Satna,24.561878200000002,80.85495554511736,1060,,Asia/Kolkata,TNI,IN,Sa
 TNJ,WIDN,Kidjang Airport,0.919167,104.53611,52,,Asia/Jakarta,TNJ,ID,Tanjungpinang,Riau Islands,,AP
 TNK,4KA,Tununak,60.5753352,-165.26930269019948,14,,America/Anchorage,TNK,US,,,,AP
 TNL,,Ternopol,49.566666,25.6,0,,Europe/Kiev,TNL,UA,Ternopil',Ternopil,,AP
-TNM,SCRM,Teniente R. Marsh Martin,-62.190556,-58.98639,147,,America/Santiago,TNM,AQ,Stanley,,,AP
+TNM,SCRM,Teniente R. Marsh Martin,-62.190556,-58.98639,147,,America/Punta_Arenas,TNM,AQ,Stanley,,,AP
 TNN,RCNN,Tainan Airport,22.95073545,120.2091711929723,63,http://www.tna.gov.tw/,Asia/Taipei,TNN,TW,Tainan,Taiwan,Tainan,AP
 TNO,MRTM,Tamarindo,10.314909199999999,-85.81544160967911,41,,America/Costa_Rica,TNO,CR,Santa Cruz,Guanacaste,,AP
 TNP,KTNP,Twentynine Palms,34.1317,-115.946,1888,http://cms.sbcounty.gov/airports/Airports/TwentyninePalms.aspx,America/Los_Angeles,TNP,US,Twentynine Palms,California,San Bernardino County,AP
@@ -7752,7 +7752,7 @@ TNU,KTNU,Newton Municipal Airport,41.7,-93.05,953,http://www.newtongov.org/index
 TNV,PLFA,Tabuaeran,3.833333,-159.35,0,,Pacific/Kiritimati,TNV,KI,Napari Village,Line Islands,Tabuaeran,AP
 TNW,SEJD,Jumandy,62.666195,-153.7112,1234,http://www.dgac.gob.ec/tena/,America/Guayaquil,TNW,EC,,,,AP
 TNX,VDST,Stung Treng,13.5325495,106.01475211610405,203,,Asia/Phnom_Penh,TNX,KH,Stung Treng,Stung Treng,,AP
-TNZ,ZMTL,Tosontsengel,48.7408231,98.2757583,5610,,Asia/Hovd,TNZ,MN,Tosontsengel,Dzabkhan,,AP
+TNZ,ZMTL,Tosontsengel,48.7408231,98.2757583,5610,,Asia/Ulaanbaatar,TNZ,MN,Tosontsengel,Dzabkhan,,AP
 TOA,KTOA,Torrance Airport,33.8027967,-118.34003744467967,103,http://www.torranceca.gov/487.htm,America/Los_Angeles,TOA,US,Torrance,California,Los Angeles County,AP
 TOB,HLGN,Tobruk,31.861688649999998,23.90982265787035,519,,Africa/Tripoli,TOB,LY,Tobruk,Sha`biyat al Butnan,,AP
 TOC,KTOC,Toccoa RG Letourneau Field,34.583332,-83.316666,996,http://www.stephenscountyga.com/airport.cfm?lid=249,America/New_York,TOC,US,Toccoa,Georgia,Stephens County,AP
@@ -7961,7 +7961,7 @@ UAS,HKSB,Samburu,0.466667,37.55,3295,,Africa/Nairobi,UAS,KE,Isiolo,Isiolo,,AP
 UAX,MGUX,Uaxactun,17.3931494,-89.6348411,573,,America/Guatemala,UAX,GT,San Jose,Peten,Municipio de San Jose,AP
 UBA,SBUR,Uberaba Airport,-19.776388,-47.958332,2655,,America/Sao_Paulo,UBA,BR,Uberaba,Minas Gerais,Uberaba,AP
 UBB,YMAA,Mabuiag Island,-9.9495927,142.19493860304968,0,,Australia/Brisbane,UBB,AU,,,,AP
-UBI,AYUI,Buin,-6.7309104,155.6839500874595,230,,Pacific/Port_Moresby,UBI,PG,Panguna,Bougainville,,AP
+UBI,AYUI,Buin,-6.7309104,155.6839500874595,230,,Pacific/Bougainville,UBI,PG,Panguna,Bougainville,,AP
 UBJ,RJDC,Yamaguchi Ube Airport,33.9294836,131.27519368983468,23,,Asia/Tokyo,UBJ,JP,Ube,Yamaguchi,,AP
 UBN,ZMCK,New Ulaanbaatar International Airport,47.65,106.818889,4482,,Asia/Ulaanbaatar,UBN,MN,Zuunmod,Central Aimak,,AP
 UBP,VTUU,Ubon Ratchathani International Airport,15.246491,104.87068,406,,Asia/Bangkok,UBP,TH,Ubon Ratchathani,Changwat Ubon Ratchathani,,AP
@@ -8020,7 +8020,7 @@ UJU,,Uiju Airfield,40.1505605,124.49878687367472,0,,Asia/Pyongyang,UJU,KP,Uiju,P
 UKA,HKUK,Ukunda Airport,-4.3,39.566666,98,http://www.kenyaairports.co.ke/kaa/airports/airstrips/ukunda_intro.html,Africa/Nairobi,UKA,KE,Gazi,Kwale,,AP
 UKB,RJBE,Kobe Airport,34.63428055,135.22785050798507,22,,Asia/Tokyo,OSA,JP,Kobe,Hyogo,,AP
 UKE,VEUK,Utkela Airport,20.097778,83.183333,685,,Asia/Kolkata,UKE,IN,Utkela,Odisha,Kalahandi district,AP
-UKG,UEBT,Ust-Kuiga,70.00139,135.54972,327,,Asia/Yakutsk,UKG,RU,Ust-Kuyga,Sakha,,AP
+UKG,UEBT,Ust-Kuiga,70.00139,135.54972,327,,Asia/Vladivostok,UKG,RU,Ust-Kuyga,Sakha,,AP
 UKH,,Mukhaizna,19.3823858,56.40542506293076,473,,Asia/Muscat,UKH,OM,Hayma',Al Wusta,,AP
 UKI,KUKI,Ukiah,39.1268845,-123.19738871459245,614,http://www.cityofukiah.com/ukiah-airport/,America/Los_Angeles,UKI,US,Ukiah,California,Mendocino County,AP
 UKK,UASK,Ust-Kamenogorsk Airport,50.034302100000005,82.49913736104511,939,,Asia/Almaty,UKK,KZ,Belusovka,East Kazakhstan,,AP
@@ -8049,7 +8049,7 @@ ULU,HUGU,Gulu,2.81080155,32.26994056577095,3510,,Africa/Kampala,ULU,UG,Gulu,Nort
 ULV,UWLL,Baratayevka,54.269227099999995,48.22490186377723,463,,Europe/Samara,ULY,RU,,,,AP
 ULX,FAUS,Ulusaba,-24.7814137,31.3555238,1263,,Africa/Johannesburg,ULX,ZA,Thulamahashi,Limpopo,,AP
 ULY,UWLW,Ulyanovsk Vostochny Airport,54.266666,48.216667,252,,Europe/Samara,ULY,RU,Isheyevka,Ulyanovsk,,AP
-ULZ,ZMDN,Uliastai,47.7414683,96.8499229,5800,,Asia/Hovd,ULZ,MN,Uliastay,Dzabkhan,,AP
+ULZ,ZMDN,Uliastai,47.7414683,96.8499229,5800,,Asia/Ulaanbaatar,ULZ,MN,Uliastay,Dzabkhan,,AP
 UMA,MUMA,Punta De Maisi,20.2423436,-74.1490094,3,,America/Havana,UMA,CU,Maisi,Guantanamo,,AP
 UMB,FLKM,Kalumbila Airport,-12.2536,25.4443,4354,,Africa/Lusaka,UMB,ZM,,,,AP
 UMC,AYUC,Umba,-7.021325,145.96630039886003,5950,,Pacific/Port_Moresby,UMC,PG,,,,AP
@@ -8444,7 +8444,7 @@ WKF,FAWK,Waterkloof AFB,-30.316668,25.3,4311,,Africa/Johannesburg,PRY,ZA,Colesbe
 WKI,FVWT,Hwange,-18.3623096,26.52106461017609,2463,,Africa/Harare,WKI,ZW,Hwange,Matabeleland North,Hwange District,AP
 WKJ,RJCW,Hokkaido Airport,45.39943,141.7974,52,,Asia/Tokyo,WKJ,JP,Makubetsu,Hokkaido,,AP
 WKK,5A8,Aleknagik,59.2824,-158.6181,29,,America/Anchorage,WKK,US,,,,AP
-WKN,AYWQ,Wakunai,-5.8604274499999995,155.22238548987872,22,,Pacific/Port_Moresby,WKN,PG,Arawa,Bougainville,,AP
+WKN,AYWQ,Wakunai,-5.8604274499999995,155.22238548987872,22,,Pacific/Bougainville,WKN,PG,Arawa,Bougainville,,AP
 WKR,MYAW,Walker's Cay,27.259706,-78.4014295,19,,America/Nassau,WKR,BS,High Rock,East Grand Bahama,,AP
 WLA,YWAL,Wallal,-19.776862649999998,120.65183811802402,29,,Australia/Perth,WLA,AU,,,,AP
 WLC,YWCH,Walcha,-30.983334,151.6,3448,,Australia/Sydney,WLC,AU,Enmore,New South Wales,Armidale Dumaresq,AP
@@ -8496,14 +8496,14 @@ WOR,,Moramba,-14.883333,47.283333,0,,Indian/Antananarivo,WOR,MG,,,,AP
 WOS,ZKWS,Wonsan,50.216667,-126.61667,544,,Asia/Pyongyang,WOS,KP,,,,AP
 WOT,RCWA,Wonan,23.416668,119.5,0,http://www.mkport.gov.tw/English/index.htm,Asia/Taipei,WOT,TW,Ma-kung,Taiwan,Penghu,AP
 WOW,PAUO,Willow,61.833332,-150.16667,108,,America/Anchorage,WOW,US,Willow,Alaska,Matanuska-Susitna Borough,AP
-WPA,SCAS,Puerto Aisen,-45.4,-72.7,19,,America/Santiago,WPA,CL,Puerto Aisen,Aisen,Provincia de Aisen,AP
+WPA,SCAS,Puerto Aisen,-45.4,-72.7,19,,America/Coyhaique,WPA,CL,Puerto Aisen,Aisen,Provincia de Aisen,AP
 WPB,FMNG,Port Berge,-15.55,47.666668,49,,Indian/Antananarivo,WPB,MG,Antsohihy,Sofia,,AP
 WPC,CZPC,Pincher Creek,49.483334,-113.95,3746,,America/Edmonton,WPC,CA,,,,AP
 WPK,YWMP,Wrotham Park,-16.6583004,144.0019989,515,,Australia/Brisbane,WPK,AU,Mareeba,Queensland,Tablelands,AP
 WPL,CAQ8,Powell Lake,50.183334,-124.4,216,,America/Vancouver,WPL,CA,,,,AP
 WPM,AYXP,Wipim,-8.816667,143.03334,118,,Pacific/Port_Moresby,WPM,PG,,,,AP
 WPO,K7V2,North Fork Valley,38.86667,-107.6,5649,,America/Denver,WPO,US,Paonia,Colorado,Delta County,AP
-WPR,SCFM,Porvenir,-53.25,-70.333336,39,,America/Santiago,WPR,CL,Punta Arenas,Magallanes,Provincia de Magallanes,AP
+WPR,SCFM,Porvenir,-53.25,-70.333336,39,,America/Punta_Arenas,WPR,CL,Punta Arenas,Magallanes,Provincia de Magallanes,AP
 WPU,SCGZ,Puerto Williams,-54.95,-68.25,1381,,America/Santiago,WPU,CL,Ushuaia,Tierra del Fuego,,AP
 WRA,HAWR,Warder,6.9755902,45.3371073,1833,,Africa/Addis_Ababa,WRA,ET,Dhuusamarreeb,Galguduud,,AP
 WRB,KWRB,Robins AFB,32.695557,-83.64778,337,http://www.robins.af.mil/,America/New_York,MCN,US,Centerville,Georgia,Houston County,AP
@@ -8673,7 +8673,7 @@ XTO,YTAM,Taroom,-25.433332,149.8,675,,Australia/Brisbane,XTO,AU,Taroom,Queenslan
 XTR,YTAA,Tara,-27.283333,150.46666,1000,,Australia/Brisbane,XTR,AU,Chinchilla,Queensland,Western Downs,AP
 XUZ,ZSXZ,Xuzhou Guanyin Airport,34.058505499999995,117.55572772215724,0,,Asia/Shanghai,XUZ,CN,Suicheng,Jiangsu Sheng,,AP
 XVL,,Vinh Long,10.25,105.95,27,,Asia/Ho_Chi_Minh,XVL,VN,Vinh Long,Vinh Long,,AP
-XWA,KXWA,Williston Basin International Airport,48.260548400000005,-103.74677072876773,2344,https://www.flywilliston.net/,America/Toronto,XWA,US,Williston,North Dakota,Williams County,AP
+XWA,KXWA,Williston Basin International Airport,48.260548400000005,-103.74677072876773,2344,https://www.flywilliston.net/,America/Chicago,XWA,US,Williston,North Dakota,Williams County,AP
 XYA,AGGY,Yandina,-9.0932316,159.2190933,60,,Pacific/Guadalcanal,XYA,SB,Honiara,Guadalcanal,,AP
 XYE,VYYE,Ye,15.25,97.85,32,,Asia/Rangoon,XYE,MM,Sangkhla Buri,Kanchanaburi,,AP
 XYR,AYED,Yellow River,-3.883333,141.78334,190,,Pacific/Port_Moresby,XYR,PG,Ubrub,Papua,,AP
@@ -8893,7 +8893,7 @@ YLX,ZGYL,Yulin Fumian Airport,22.438056,110.120833,449,,Asia/Shanghai,YLX,CN,Yul
 YLY,CYNJ,Langley Regional,49.100854049999995,-122.62808976800964,34,,America/Vancouver,YLY,CA,Langley,British Columbia,,AP
 YMA,CYMA,Mayo,63.6166166,-135.8690225156807,1653,,America/Whitehorse,YMA,CA,,,,AP
 YMB,CAD5,Merritt,50.11667,-120.75,2080,,America/Vancouver,YMB,CA,Merritt,British Columbia,,AP
-YMD,,Mould Bay,76.25,-119.5,30,,America/Rankin_Inlet,YMD,CA,,,,AP
+YMD,,Mould Bay,76.25,-119.5,30,,America/Edmonton,YMD,CA,,,,AP
 YME,CYME,Matane,48.833332,-67.51667,102,,America/Montreal,YME,CA,Matane,Quebec,Bas-Saint-Laurent,AP
 YMF,,Montagne Harbor,48.816666,-123.2,0,,America/Vancouver,YMF,CA,Point Roberts,Washington,Whatcom County,AP
 YMG,CYMG,Manitouwadge,49.0828647,-85.86072073634787,1198,,America/Toronto,YMG,CA,,,,AP
@@ -8917,7 +8917,7 @@ YNC,CYNC,Wemindji,53.010420749999994,-78.83166404601303,66,,America/Montreal,YNC
 YND,CYND,Gatineau Airport,45.483334,-75.63333,211,http://www.ego-airport.ca/english/propos_ego/,America/Toronto,YOW,CA,,,,AP
 YNE,CYNE,Norway House Airport,53.95694255,-97.84823872487667,734,,America/Winnipeg,YNE,CA,,,,AP
 YNG,KYNG,Youngstown,41.26073745,-80.67497084511017,1192,,America/New_York,YNG,US,Howland Center,Ohio,Trumbull County,AP
-YNH,CYNH,Hudson Hope,56.0,-121.9,2220,,America/Edmonton,YNH,CA,Chetwynd,British Columbia,,AP
+YNH,CYNH,Hudson Hope,56.0,-121.9,2220,,America/Dawson_Creek,YNH,CA,Chetwynd,British Columbia,,AP
 YNJ,ZYYJ,Yanji Chaoyangchuan Airport,42.8787858,129.4487048951637,624,,Asia/Shanghai,YNJ,CN,,,,AP
 YNL,CYNL,Points North Landing,58.2688607,-104.079962,1605,,America/Regina,YNL,CA,,,,AP
 YNM,CYNM,Matagami,49.76001035,-77.7987925166334,918,,America/Montreal,YNM,CA,,,,AP
