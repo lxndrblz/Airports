@@ -675,7 +675,7 @@ BFI,KBFI,Boeing Field International Airport,47.5371,-122.3037,36,,America/Los_An
 BFJ,ZUBJ,Bijie Airport,27.300278,105.301389,4898,,Asia/Chongqing,BFJ,CN,Bijie,Guizhou Sheng,,AP
 BFK,KBKF,Buffalo Municipal Airport,39.733334,-104.86667,5390,,America/Denver,DEN,US,Aurora,Colorado,Adams County,AP
 BFL,KBFL,Meadows Field Airport,35.4372678,-119.05922366074273,479,,America/Los_Angeles,BFL,US,Oildale,California,Kern County,AP
-BFM,KBFM,Mobile Downtown Airport,30.683332,-88.23333,200,,America/Chicago,MOB,US,,,,AP
+BFM,KBFM,Mobile International Airport,30.6267806,-88.0680908,26,,America/Chicago,MOB,US,Mobile,Alabama,Mobile County,AP
 BFN,FABL,Bram Fischer International Airport,-29.0922444,26.296681782348287,4425,,Africa/Johannesburg,BFN,ZA,Bloemfontein,Orange Free State,Mangaung Metropolitan Municipality,AP
 BFO,FVCZ,Buffalo Range,-21.009167,31.579166,1437,,Africa/Harare,BFO,ZW,,,,AP
 BFP,KBVI,Beaver Falls,40.766666,-80.4,1187,,America/New_York,BFP,US,West Mayfield,Pennsylvania,Beaver County,AP
@@ -2828,7 +2828,7 @@ GUB,MMGR,Guerrero Negro,28.02557195,-114.02220983499515,26,,America/Mazatlan,GUB
 GUC,KGUC,Gunnison Airport,38.5323609,-106.93982729134346,7604,,America/Denver,GUC,US,Gunnison,Colorado,Gunnison County,AP
 GUD,GAGM,Goundam,16.3625833,-3.5990064,849,,Africa/Bamako,GUD,ML,Goundam,Tombouctou,,AP
 GUE,,Guriaso,-3.58032505,141.59136896882455,291,,Pacific/Port_Moresby,GUE,PG,,,,AP
-GUF,KJKA,Edwards,30.166668,-87.583336,0,http://www.jka.us.com/,America/Chicago,GUF,US,Orange Beach,Alabama,Baldwin County,AP
+GUF,KJKA,Gulf Shores International Airport,30.2896389,-87.6717778,17,https://flyjka.com/,America/Chicago,GUF,US,Gulf Shores,Alabama,Baldwin County,AP
 GUG,AYGF,Guari,-8.516667,146.9,2769,,Pacific/Port_Moresby,GUG,PG,,,,AP
 GUH,YGDH,Gunnedah,-30.95742505,150.24905249486724,823,,Australia/Sydney,GUH,AU,Gunnedah,New South Wales,Gunnedah,AP
 GUI,SVGI,Guiria,10.5764238,-62.31121093515691,65,,America/Caracas,GUI,VE,Gueiria,Sucre,Municipio Valdez,AP
@@ -4582,7 +4582,7 @@ LUF,KLUF,Luke AFB,33.61667,-111.916664,1446,http://www.luke.af.mil/,America/Phoe
 LUG,LSZA,Lugano Airport,46.016666,8.966667,997,,Europe/Zurich,LUG,CH,Viganello,Ticino,Lugano District,AP
 LUH,VILD,Ludhiana Sahnewal Airport,30.9,75.85,849,,Asia/Kolkata,LUH,IN,Ludhiana,Punjab,Ludhiana,AP
 LUI,MHCR,La Union,13.333333,-87.85,85,,America/Tegucigalpa,LUI,HN,La Union,La Union,,AP
-LUK,KLUK,Cincinnati Municipal Lunken Airport,39.033333,-84.666664,816,,America/New_York,CVG,US,Oakbrook,Kentucky,Boone County,AP
+LUK,KLUK,Cincinnati Municipal Lunken Airport,39.1029772,-84.4176058,482,,America/New_York,CVG,US,Cincinnati,Ohio,Hamilton County,AP
 LUL,KLUL,Hesler-Noble Field,31.67150365,-89.17064951513436,232,,America/Chicago,LUL,US,Laurel,Mississippi,Jones County,AP
 LUM,ZPMS,Dehong Mangshi Airport,24.399627,98.52863867335108,2870,,Asia/Shanghai,LUM,CN,,,,AP
 LUN,FLKK,Kenneth Kaunda International Airport,-15.3301972,28.453200826570317,3750,http://www.nacl.co.zm/?page_id=336,Africa/Lusaka,LUN,ZM,Lusaka,Lusaka,,AP
