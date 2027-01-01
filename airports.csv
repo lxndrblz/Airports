@@ -4330,7 +4330,7 @@ LGN,AYLL,Linga Linga,-5.683333,149.41667,17,,Pacific/Port_Moresby,LGN,PG,,,,AP
 LGO,EDWL,Langeoog,53.766666,7.533333,7,,Europe/Berlin,LGO,DE,Langeoog,Lower Saxony,,AP
 LGP,RPLP,Legaspi Airport,13.157237550000001,123.73422647609632,66,,Asia/Manila,LGP,PH,Sagpon,Bicol,Province of Albay,AP
 LGQ,SENL,Lago Agrio Airport,0.0919515,-76.87013302295729,980,,America/Guayaquil,LGQ,EC,Nueva Loja,Sucumbios,,AP
-LGR,SCHR,Cochrane,-47.166668,-72.0,643,,America/Santiago,LGR,CL,Cochrane,Aisen,Provincia Capitan Prat,AP
+LGR,SCHR,Cochrane,-47.166668,-72.0,643,,America/Coyhaique,LGR,CL,Cochrane,Aisen,Provincia Capitan Prat,AP
 LGS,SAMM,Malargue,-35.493180800000005,-69.57298722844945,4685,,America/Argentina/Mendoza,LGS,AR,Malargue,Mendoza,,AP
 LGT,SKGA,Las Gaviotas,4.550543,-70.925353,591,,America/Bogota,LGT,CO,Cumaribo,Vichada,,AP
 LGU,KLGU,Cache,41.7875,-111.855,4457,http://logan-cacheairport.org/,America/Denver,LGU,US,Hyde Park,Utah,Cache County,AP
@@ -5759,7 +5759,7 @@ OKV,AYOF,Okao,-5.556893049999999,141.0320208205246,416,,Pacific/Port_Moresby,OKV
 OKY,YBOK,Oakey,-27.40892605,151.7369350152984,1312,,Australia/Brisbane,OKY,AU,Oakey,Queensland,Toowoomba,AP
 OLA,ENOL,Orland,63.699543500000004,9.612357399776467,16,,Europe/Oslo,OLA,NO,Brekstad,Sor-Trondelag,Orland,AP
 OLB,LIEO,Olbia Costa Smeralda Airport,40.89937665,9.517745484294872,22,,Europe/Rome,OLB,IT,Olbia,Sardinia,Provincia di Olbia-Tempio,AP
-OLC,SDCG,Sen. Eunice Micheles,-3.470869,-68.95853,255,,America/Manaus,OLC,BR,Sao Paulo de Olivenca,Amazonas,Sao Paulo De Olivenca,AP
+OLC,SDCG,Sen. Eunice Micheles,-3.470869,-68.95853,255,,America/Eirunepe,OLC,BR,Sao Paulo de Olivenca,Amazonas,Sao Paulo De Olivenca,AP
 OLD,KOLD,Old Town,44.933334,-68.65,147,,America/New_York,OLD,US,Old Town,Maine,Penobscot County,AP
 OLE,,Municipal,42.240833,-78.37666,2073,,America/New_York,OLE,US,Cuba,New York,Allegany County,AP
 OLF,KOLF,Wolf Point International Airport,48.094723,-105.56639,1975,,America/Denver,OLF,US,Wolf Point,Montana,Roosevelt County,AP
@@ -7483,7 +7483,7 @@ TBP,SPME,Capitan FAP Pedro Canga Rodriguez Airport,-3.566667,-80.416664,115,,Ame
 TBQ,AYTR,Tarabo,12.3,22.75,6100,,Pacific/Port_Moresby,TBQ,PG,,,,AP
 TBR,KTBR,Statesboro-Bulloch County Airport,32.483064999999996,-81.73961004884927,187,,America/New_York,TBR,US,Statesboro,Georgia,Bulloch County,AP
 TBS,UGTB,Tbilisi International Airport,41.66958674999999,44.95514406314355,1624,http://www.tbilisiairport.com/,Asia/Tbilisi,TBS,GE,Didi Lilo,,,AP
-TBT,SBTT,Tabatinga International Airport,-4.233333,-69.933334,279,,America/Manaus,TBT,BR,Tabatinga,Amazonas,Tabatinga,AP
+TBT,SBTT,Tabatinga International Airport,-4.233333,-69.933334,279,,America/Eirunepe,TBT,BR,Tabatinga,Amazonas,Tabatinga,AP
 TBU,NFTF,Fua'amotu International Airport,-21.2421623,-175.1443417987285,126,,Pacific/Tongatapu,TBU,TO,Vaini,Tongatapu,,AP
 TBV,,Tabal,8.3027,171.1615,32,,Pacific/Majuro,TBV,MH,Tabal Island,Ratak Chain,,AP
 TBW,UUOT,Tambov Donskoye Airport,52.716667,41.433334,413,,Europe/Moscow,TBW,RU,Tambov,Tambov,,AP
